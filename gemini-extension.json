@@ -1,0 +1,12 @@
+{
+  "name": "mastermind-security-design",
+  "version": "1.0.0",
+  "description": "Design CCTV, access control, intruder alarm and cable systems from the Gemini CLI. Check camera coverage, then export PDF, DXF and IFC files for AutoCAD and Revit.",
+  "mcpServers": {
+    "msd": {
+      "url": "https://mastermindsecuritydesign.com/mcp",
+      "type": "http"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
